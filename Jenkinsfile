@@ -50,7 +50,7 @@ pipeline {
 
     stage('Quality Gate') {
       steps {
-          timeout(time: 5, unit: 'MINUTES') {
+          timeout(time: 7, unit: 'MINUTES') {
               // Runs on the default jnlp container; doesn't need node or sonar-scanner
               waitForQualityGate abortPipeline: true
           }
